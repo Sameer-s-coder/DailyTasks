@@ -1,0 +1,19 @@
+
+{
+  "name": "campus-event-registration-api",
+  "version": "1.0.0",
+  "description": "REST API for campus event registration and waitlist management",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
